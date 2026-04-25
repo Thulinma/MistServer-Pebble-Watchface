@@ -1,0 +1,55 @@
+{
+  "name": "mist_wf",
+  "author": "Thulinma",
+  "version": "2.1.0",
+  "keywords": [
+    "MistServer",
+    "DDVTech"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "MistServer",
+    "uuid": "68cc0fc5-9b8f-457b-a43b-8fb25ca2b84f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "capabilities": [
+      "health"
+    ],
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_BACKGROUND",
+          "file": "images/mist_converted.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_BT_ICON",
+          "file": "images/bt-icon.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "images/mist_icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
